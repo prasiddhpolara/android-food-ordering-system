@@ -1,0 +1,15 @@
+# Local Android SDK configuration
+local.properties
+# Gradle and Android build output
+.gradle/
+**/build/
+**/.idea/
+*.iml
+# Local machine / IDE files
+.DS_Store
+Thumbs.db
+*.jks
+*.keystore
+# Kotlin / Java generated files
+**/out/
+**/bin/

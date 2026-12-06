@@ -1,0 +1,57 @@
+<resources>
+    <string name="app_name">Foodie – Food Ordering</string>
+    <string name="title_welcome">Food Delivery App</string>
+    <string name="title_enjoy">Enjoy</string>
+    <string name="title_eating">Eating</string>
+    <string name="subtitle_welcome">All the delicious food on your phone</string>
+    <string name="btn_get_started">Get Started</string>
+
+    <string name="hi_user">Hello, Food Lover!</string>
+    <string name="search_and_order">Search and Order</string>
+    <string name="banner_title">Up to 49% off</string>
+    <string name="banner_dates">Jan 12 - Feb 10</string>
+    <string name="btn_order_now">Order Now</string>
+    <string name="hint_search">Search Your Favorite Food</string>
+    <string name="label_categories">Categories</string>
+    <string name="label_recommended">Recommended</string>
+    <string name="label_see_more">See more</string>
+
+    <string name="cat_pizza">Pizza</string>
+    <string name="cat_burger">Burger</string>
+    <string name="cat_hotdog">Hotdog</string>
+    <string name="cat_drink">Drink</string>
+
+    <string name="food_pepperoni_pizza">Pepperoni pizza</string>
+    <string name="food_cheese_burger">Cheese Burger</string>
+    <string name="food_veg_pizza">vegetable Pizza</string>
+    <string name="food_pepperoni">Pepperoni</string>
+
+    <string name="price_13_10">$13.10</string>
+    <string name="price_9_76">$9.76</string>
+    <string name="price_17_58">$17.58</string>
+    <string name="price_19_52">$19.52</string>
+    <string name="price_item_total">$37.100</string>
+    <string name="price_tax">$2.0</string>
+    <string name="price_delivery">$10.0</string>
+    <string name="price_total">$49.100</string>
+
+    <string name="title_my_cart">My Cart</string>
+    <string name="label_item_total">Item Total:</string>
+    <string name="label_tax">Tax:</string>
+    <string name="label_delivery">Delivery Services:</string>
+    <string name="label_total">Total:</string>
+    <string name="btn_checkout">Checkout</string>
+
+    <string name="rating_value">4.9</string>
+    <string name="time_value">20 min</string>
+    <string name="calories_value">70 calories</string>
+    <string name="product_description">100% Beef Patty, Pasteurized Process American Cheese, Ketchup, Pickle Slices, Onions, Mustard</string>
+    <string name="label_total_price">Total Price</string>
+    <string name="btn_add_to_cart">Add to cart</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_cart">Cart</string>
+    <string name="nav_support">Support</string>
+    <string name="nav_settings">Settings</string>
+</resources>
